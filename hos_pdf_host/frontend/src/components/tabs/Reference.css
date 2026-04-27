@@ -1,0 +1,264 @@
+.reference {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.reference-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.reference-header h2 {
+  margin: 0 0 8px 0;
+  color: #1f2937;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.reference-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 1.125rem;
+}
+
+.quick-reference {
+  margin-bottom: 32px;
+}
+
+.quick-reference h3 {
+  margin: 0 0 20px 0;
+  color: #1f2937;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.quick-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.quick-card h4 {
+  margin: 0 0 16px 0;
+  color: #1f2937;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.quick-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quick-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.quick-item:last-child {
+  border-bottom: none;
+}
+
+.item-label {
+  font-weight: 500;
+  color: #374151;
+  font-size: 0.875rem;
+}
+
+.item-value {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 0.875rem;
+}
+
+.regulations-section {
+  margin-bottom: 32px;
+}
+
+.regulations-section h3 {
+  margin: 0 0 20px 0;
+  color: #1f2937;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.regulations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.regulation-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.regulation-card h4 {
+  margin: 0 0 12px 0;
+  color: #1f2937;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.regulation-content {
+  margin: 0 0 16px 0;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.key-points {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.key-points li {
+  color: #4b5563;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.key-points li:last-child {
+  margin-bottom: 0;
+}
+
+.scenarios-section {
+  margin-bottom: 32px;
+}
+
+.scenarios-section h3 {
+  margin: 0 0 20px 0;
+  color: #1f2937;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.scenarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.scenario-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+.scenario-card h4 {
+  margin: 0 0 8px 0;
+  color: #1f2937;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.scenario-description {
+  margin: 0 0 16px 0;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.tips h5 {
+  margin: 0 0 8px 0;
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tips ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.tips li {
+  color: #4b5563;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.tips li:last-child {
+  margin-bottom: 0;
+}
+
+.disclaimer {
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 32px;
+}
+
+.disclaimer-content h4 {
+  margin: 0 0 12px 0;
+  color: #92400e;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.disclaimer-content p {
+  margin: 0 0 12px 0;
+  color: #92400e;
+  line-height: 1.6;
+}
+
+.disclaimer-content p:last-child {
+  margin-bottom: 0;
+}
+
+.disclaimer-content a {
+  color: #dc2626;
+  text-decoration: underline;
+}
+
+.disclaimer-content a:hover {
+  color: #b91c1c;
+}
+
+@media (max-width: 768px) {
+  .reference {
+    padding: 16px;
+  }
+
+  .reference-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .reference-header p {
+    font-size: 1rem;
+  }
+
+  .quick-grid,
+  .regulations-grid,
+  .scenarios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .regulation-card,
+  .scenario-card,
+  .quick-card {
+    padding: 16px;
+  }
+
+  .disclaimer {
+    padding: 16px;
+  }
+}

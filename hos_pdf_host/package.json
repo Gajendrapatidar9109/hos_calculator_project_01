@@ -1,0 +1,9 @@
+{
+  "name": "hos-calculator-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-frontend": "cd frontend && npm install",
+    "start-frontend": "cd frontend && npm run dev"
+  }
+}
